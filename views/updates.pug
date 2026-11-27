@@ -1,0 +1,19 @@
+doctype html
+html
+    head
+        title= title
+        meta(name="viewport" content="width=device-width, initial-scale=1")
+        link(rel="stylesheet", href="/css/style.css")
+    body
+        h1 Update Custom Object Form
+        p.table-link
+            a(href="/") Return to the homepage
+        .form-wrapper
+            form(action="/update-cobj" method="POST")
+                label(for="name") Name
+                input(type="text" id="name" name="name" required)
+                label(for="publisher") Publisher
+                input(type="text" id="publisher" name="publisher" required)
+                label(for="price") Price
+                input(type="text" id="price" name="price" required)
+                button(type="submit") Create record
